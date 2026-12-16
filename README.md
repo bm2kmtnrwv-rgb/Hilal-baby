@@ -1,2 +1,30 @@
-# Hilal-baby
-Hilal baby
+# Wordly 3.0 — iPhone uyumlu PWA
+
+## Bu pakette neler var?
+- Premium koyu zümrüt / altın arayüz
+- Günün kelimesi, seviye etiketi ve örnek kullanım
+- Kelime arşivi: İngilizce/Türkçe arama, CEFR filtresi
+- Favoriler, öğrenilenler ve tekrar zamanı filtreleri
+- 29 gramer konusu için Grammar Academy
+- Çoktan seçmeli aktif hatırlama testi
+- Aralıklı tekrar: 1, 3, 7, 14, 30 ve 60 günlük aralıklar
+- Günlük seri, öğrenilen kelime, başarı oranı ve seviye istatistikleri
+- JSON yedek alma / geri yükleme
+- Service Worker ile çevrimdışı önbellek ve iPhone ana ekrana ekleme desteği
+
+## Önemli içerik doğruluğu notu
+Bu paket, önceki Wordly 2.0 dosyalarındaki 78 düzenlenmiş kelimeyi ve 29 gramer dersini temel alır. **10.000 kelimelik A1–C2 sözlük bu pakette henüz tamamlanmış değildir.** Yanlış çeviriler veya otomatik doldurulmuş anlamsız örneklerle sayı şişirilmemiştir. Kelime veritabanı 10.000'e tamamlandığında aynı uygulama yapısına yeni veri paketi eklenebilir. CEFR dağılımı da mevcut 78 kelimenin gerçek dağılımını yansıtır; hedef dağılım değildir.
+
+## iPhone'da yayınlama
+1. ZIP'i iPhone Dosyalar uygulamasında aç.
+2. İçindeki dosyaları GitHub deposunun kök dizinine yükle (klasörün kendisini değil).
+3. GitHub → Repository → Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save.
+4. Yayınlanan adresi Safari'de aç.
+5. Paylaş → Ana Ekrana Ekle.
+6. İlk açılışta çevrimdışı dosyaların önbelleğe alınması için internet bağlantısı açık olsun.
+
+## Kullanım verisi
+Öğrenme ilerlemesi cihazın yerel depolamasında tutulur. Safari site verilerini silmeden önce İlerleme bölümünden yedek al. Bu bir PWA'dır; App Store uygulaması veya gerçek iOS kilit ekranı widget'ı değildir.
+
+## Kaynak
+Wordly 2.0 başlangıç dosyaları kullanılarak yeniden düzenlenmiştir. Kelime/gramer içerikleri uygulama içindeki JSON dosyalarındadır.
