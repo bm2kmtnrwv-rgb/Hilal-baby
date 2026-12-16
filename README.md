@@ -28,3 +28,8 @@ Bu paket, önceki Wordly 2.0 dosyalarındaki 78 düzenlenmiş kelimeyi ve 29 gra
 
 ## Kaynak
 Wordly 2.0 başlangıç dosyaları kullanılarak yeniden düzenlenmiştir. Kelime/gramer içerikleri uygulama içindeki JSON dosyalarındadır.
+
+
+## Wordly 3.1 – Daily vocabulary update
+
+This package adds 1,000 distinct everyday English headwords with Turkish equivalents to the existing 78 entries (1,078 total). New entries are grouped by practical everyday topics in the data source notes. Example sentences, IPA and detailed sense distinctions are not yet populated for these 1,000 additions; they are intentionally left blank rather than fabricated. CEFR labels for the additions are approximate starter-level labels.
