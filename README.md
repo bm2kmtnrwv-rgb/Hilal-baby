@@ -33,3 +33,13 @@ Wordly 2.0 başlangıç dosyaları kullanılarak yeniden düzenlenmiştir. Kelim
 ## Wordly 3.1 – Daily vocabulary update
 
 This package adds 1,000 distinct everyday English headwords with Turkish equivalents to the existing 78 entries (1,078 total). New entries are grouped by practical everyday topics in the data source notes. Example sentences, IPA and detailed sense distinctions are not yet populated for these 1,000 additions; they are intentionally left blank rather than fabricated. CEFR labels for the additions are approximate starter-level labels.
+
+
+## Wordly 3.2 – A2 Expansion
+
+This release preserves the previous app and vocabulary data and adds 1,000 new A2-level entries. New entries include Turkish meanings, part of speech, example sentences with Turkish translations, pronunciation where available in the local pronunciation dictionary, usage guidance, and grammar notes.
+
+
+### A2 package details
+
+The 1,000 additions consist of 922 single-word entries and 78 common everyday expressions. Pronunciation is supplied when the local pronunciation dictionary has a matching entry; entries without a verified IPA transcription leave that field blank. All previous app assets and 1,078 existing vocabulary records are retained.
