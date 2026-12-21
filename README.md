@@ -43,3 +43,14 @@ This release preserves the previous app and vocabulary data and adds 1,000 new A
 ### A2 package details
 
 The 1,000 additions consist of 922 single-word entries and 78 common everyday expressions. Pronunciation is supplied when the local pronunciation dictionary has a matching entry; entries without a verified IPA transcription leave that field blank. All previous app assets and 1,078 existing vocabulary records are retained.
+
+
+## Wordly 3.3 – B1 vocabulary expansion
+- 500 new B1 vocabulary entries added.
+- Each entry includes a Turkish meaning, part of speech, example sentence and Turkish translation, grammar label, usage note, and IPA where available.
+- Total vocabulary: 2,578 entries (including previous A1/A2/B1/B2 content).
+- CEFR levels are editorial estimates for learning support, not an official certification.
+
+
+### B1 örnek cümle iyileştirmesi
+B1 paketindeki örnekler kelime türüne göre yeniden düzenlendi; fiil, isim, sıfat ve kalıp ifadeler için ayrı örnek/kullanım açıklamaları eklendi.
