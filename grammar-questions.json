@@ -1,0 +1,600 @@
+[
+  {
+    "topic": "Present Simple",
+    "level": "A2",
+    "question": "She _____ coffee every morning.",
+    "options": [
+      "drink",
+      "drinks",
+      "is drinking",
+      "drank"
+    ],
+    "answer": 1,
+    "explanation": "Her morning alışkanlığı anlatılıyor. Present Simple kullanılır; She ile olumlu cümlede fiile -s gelir."
+  },
+  {
+    "topic": "Present Simple",
+    "level": "A2",
+    "question": "They _____ in Istanbul.",
+    "options": [
+      "lives",
+      "living",
+      "live",
+      "are live"
+    ],
+    "answer": 2,
+    "explanation": "They çoğul öznesiyle Present Simple fiilinin yalın hali live kullanılır."
+  },
+  {
+    "topic": "Present Simple",
+    "level": "A2",
+    "question": "_____ he work on Saturdays?",
+    "options": [
+      "Do",
+      "Does",
+      "Is",
+      "Has"
+    ],
+    "answer": 1,
+    "explanation": "He ile Present Simple soru yapısı Does + özne + V1 şeklindedir."
+  },
+  {
+    "topic": "Present Continuous",
+    "level": "A2",
+    "question": "Look! The baby _____.",
+    "options": [
+      "sleeps",
+      "slept",
+      "is sleeping",
+      "sleep"
+    ],
+    "answer": 2,
+    "explanation": "Look! şu anda görülen eylemi işaret eder. Present Continuous: am/is/are + V-ing."
+  },
+  {
+    "topic": "Present Continuous",
+    "level": "A2",
+    "question": "I _____ dinner right now.",
+    "options": [
+      "cook",
+      "cooked",
+      "am cooking",
+      "cooks"
+    ],
+    "answer": 2,
+    "explanation": "Right now şu anı belirtir; I am + cooking kullanılır."
+  },
+  {
+    "topic": "Past Simple",
+    "level": "A2",
+    "question": "We _____ our grandparents yesterday.",
+    "options": [
+      "visit",
+      "visited",
+      "have visit",
+      "are visiting"
+    ],
+    "answer": 1,
+    "explanation": "Yesterday bitmiş geçmiş zamanı gösterir. Düzenli fiil visit → visited."
+  },
+  {
+    "topic": "Past Simple",
+    "level": "A2",
+    "question": "He _____ to Ankara last week.",
+    "options": [
+      "go",
+      "goes",
+      "went",
+      "has gone"
+    ],
+    "answer": 2,
+    "explanation": "Last week bitmiş geçmiş zaman ifadesidir. Go fiilinin V2 biçimi went'tir."
+  },
+  {
+    "topic": "Past Simple",
+    "level": "A2",
+    "question": "_____ you see that film last night?",
+    "options": [
+      "Did",
+      "Do",
+      "Have",
+      "Were"
+    ],
+    "answer": 0,
+    "explanation": "Past Simple soruda Did + özne + V1 kullanılır; saw değil see gelir."
+  },
+  {
+    "topic": "Past Continuous",
+    "level": "B1",
+    "question": "At 9 p.m. yesterday, I _____ a book.",
+    "options": [
+      "read",
+      "was reading",
+      "am reading",
+      "have read"
+    ],
+    "answer": 1,
+    "explanation": "Geçmişte belirli bir anda devam eden eylem: was/were + V-ing."
+  },
+  {
+    "topic": "Past Continuous",
+    "level": "B1",
+    "question": "They _____ when the phone rang.",
+    "options": [
+      "slept",
+      "were sleeping",
+      "are sleeping",
+      "have slept"
+    ],
+    "answer": 1,
+    "explanation": "Uzun süren arka plan eylemi Past Continuous, araya giren kısa olay Past Simple olur."
+  },
+  {
+    "topic": "Present Perfect",
+    "level": "B1",
+    "question": "I _____ never _____ sushi.",
+    "options": [
+      "did / eat",
+      "have / eaten",
+      "am / eating",
+      "was / eat"
+    ],
+    "answer": 1,
+    "explanation": "Deneyim anlatan never ile Present Perfect: have/has + V3. Eat'in V3 biçimi eaten."
+  },
+  {
+    "topic": "Present Perfect",
+    "level": "B1",
+    "question": "She _____ already finished her homework.",
+    "options": [
+      "have",
+      "has",
+      "is",
+      "did"
+    ],
+    "answer": 1,
+    "explanation": "She ile yardımcı fiil has kullanılır: has + V3."
+  },
+  {
+    "topic": "Present Perfect",
+    "level": "B1",
+    "question": "We _____ here since 2020.",
+    "options": [
+      "lived",
+      "live",
+      "have lived",
+      "are living"
+    ],
+    "answer": 2,
+    "explanation": "Since başlangıç noktasını belirtir; geçmişten bugüne süren durum için Present Perfect uygundur."
+  },
+  {
+    "topic": "Present Perfect vs Past Simple",
+    "level": "B1",
+    "question": "I _____ him yesterday.",
+    "options": [
+      "have seen",
+      "saw",
+      "see",
+      "am seeing"
+    ],
+    "answer": 1,
+    "explanation": "Yesterday belirli ve bitmiş geçmiş zaman verir; Past Simple saw gerekir."
+  },
+  {
+    "topic": "Future with will",
+    "level": "A2",
+    "question": "I think it _____ tomorrow.",
+    "options": [
+      "rains",
+      "rained",
+      "will rain",
+      "is rain"
+    ],
+    "answer": 2,
+    "explanation": "Tahminlerde will + V1 kullanılır."
+  },
+  {
+    "topic": "Future with going to",
+    "level": "A2",
+    "question": "Look at those clouds! It _____ rain.",
+    "options": [
+      "is going to",
+      "will to",
+      "going",
+      "is"
+    ],
+    "answer": 0,
+    "explanation": "Görünen kanıta dayalı tahmin için be going to + V1 kullanılır."
+  },
+  {
+    "topic": "Future forms",
+    "level": "B1",
+    "question": "We _____ the dentist at 3 p.m. tomorrow. It's arranged.",
+    "options": [
+      "see",
+      "are seeing",
+      "saw",
+      "have seen"
+    ],
+    "answer": 1,
+    "explanation": "Önceden ayarlanmış yakın gelecek planlarında Present Continuous kullanılabilir."
+  },
+  {
+    "topic": "Articles",
+    "level": "A2",
+    "question": "She is _____ honest person.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "—"
+    ],
+    "answer": 1,
+    "explanation": "Honest kelimesinde h sesi okunmaz; sesli sesle başladığı için an kullanılır."
+  },
+  {
+    "topic": "Articles",
+    "level": "A2",
+    "question": "I bought a book. _____ book is about history.",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "—"
+    ],
+    "answer": 2,
+    "explanation": "İlk cümlede tanıtılan kitap ikinci cümlede belirli hale gelir; the kullanılır."
+  },
+  {
+    "topic": "Countable nouns",
+    "level": "A2",
+    "question": "How _____ apples do we need?",
+    "options": [
+      "much",
+      "many",
+      "little",
+      "any of"
+    ],
+    "answer": 1,
+    "explanation": "Apples sayılabilir çoğul isimdir; soru miktarında How many kullanılır."
+  },
+  {
+    "topic": "Prepositions",
+    "level": "A2",
+    "question": "She is interested _____ art.",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "for"
+    ],
+    "answer": 2,
+    "explanation": "Interested in kalıplaşmış edat kullanımıdır."
+  },
+  {
+    "topic": "Gerund",
+    "level": "B1",
+    "question": "He enjoys _____ in the sea.",
+    "options": [
+      "swim",
+      "to swim",
+      "swimming",
+      "swam"
+    ],
+    "answer": 2,
+    "explanation": "Enjoy fiilinden sonra fiil-ing gelir: enjoys swimming."
+  },
+  {
+    "topic": "Infinitive",
+    "level": "B1",
+    "question": "They decided _____ early.",
+    "options": [
+      "leave",
+      "leaving",
+      "to leave",
+      "left"
+    ],
+    "answer": 2,
+    "explanation": "Decide fiilinden sonra to + V1 kullanılır."
+  },
+  {
+    "topic": "Modals",
+    "level": "A2",
+    "question": "You _____ wear a seat belt. It's the law.",
+    "options": [
+      "might",
+      "must",
+      "could",
+      "would"
+    ],
+    "answer": 1,
+    "explanation": "Yasal zorunluluk ve güçlü gereklilik için must kullanılır."
+  },
+  {
+    "topic": "Modals",
+    "level": "A2",
+    "question": "You look tired. You _____ get some rest.",
+    "options": [
+      "should",
+      "mustn't",
+      "can't",
+      "would"
+    ],
+    "answer": 0,
+    "explanation": "Tavsiye vermek için should + V1 kullanılır."
+  },
+  {
+    "topic": "Comparatives",
+    "level": "A2",
+    "question": "This exercise is _____ than the last one.",
+    "options": [
+      "easy",
+      "easier",
+      "easiest",
+      "more easy"
+    ],
+    "answer": 1,
+    "explanation": "Easy gibi -y ile biten sıfatlarda y → i dönüşür ve -er eklenir: easier."
+  },
+  {
+    "topic": "First Conditional",
+    "level": "B1",
+    "question": "If it _____, we'll cancel the picnic.",
+    "options": [
+      "will rain",
+      "rains",
+      "rained",
+      "is rain"
+    ],
+    "answer": 1,
+    "explanation": "First Conditional if yan cümlesinde Present Simple, ana cümlede will + V1 kullanılır."
+  },
+  {
+    "topic": "Passive Voice",
+    "level": "B1",
+    "question": "English _____ in many countries.",
+    "options": [
+      "speaks",
+      "is spoken",
+      "is speaking",
+      "spoke"
+    ],
+    "answer": 1,
+    "explanation": "Edilgen yapıda nesne özne olur; Present Simple passive: am/is/are + V3."
+  },
+  {
+    "topic": "Word order",
+    "level": "A2",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Always she is late.",
+      "She is always late.",
+      "She always late is.",
+      "She late is always."
+    ],
+    "answer": 1,
+    "explanation": "Sıklık zarfı be fiilinden sonra gelir: subject + be + adverb + complement."
+  },
+  {
+    "topic": "Pronouns",
+    "level": "A2",
+    "question": "This gift is for _____.",
+    "options": [
+      "I",
+      "my",
+      "me",
+      "mine"
+    ],
+    "answer": 2,
+    "explanation": "For edatından sonra nesne zamiri gerekir: me."
+  },
+  {
+    "topic": "There is/are",
+    "level": "A2",
+    "question": "_____ two chairs in the room.",
+    "options": [
+      "There is",
+      "There are",
+      "It is",
+      "They is"
+    ],
+    "answer": 1,
+    "explanation": "Two chairs çoğul olduğu için There are kullanılır."
+  },
+  {
+    "topic": "Past Perfect",
+    "level": "B2",
+    "question": "When we arrived, the film _____.",
+    "options": [
+      "already started",
+      "has already started",
+      "had already started",
+      "was already start"
+    ],
+    "answer": 2,
+    "explanation": "Geçmişteki başka bir olaydan daha önce tamamlanan eylem Past Perfect: had + V3."
+  },
+  {
+    "topic": "Present Perfect Continuous",
+    "level": "B2",
+    "question": "She _____ for three hours, so she's tired.",
+    "options": [
+      "studies",
+      "has been studying",
+      "is study",
+      "had study"
+    ],
+    "answer": 1,
+    "explanation": "Geçmişte başlayıp şimdiye kadar devam eden ve süresi vurgulanan eylem: has/have been + V-ing."
+  },
+  {
+    "topic": "Second Conditional",
+    "level": "B2",
+    "question": "If I _____ more time, I would learn another language.",
+    "options": [
+      "have",
+      "will have",
+      "had",
+      "would have"
+    ],
+    "answer": 2,
+    "explanation": "Second Conditional'da if yan cümlesi Past Simple, ana cümle would + V1 olur."
+  },
+  {
+    "topic": "Reported Speech",
+    "level": "B2",
+    "question": "He said that he _____ busy.",
+    "options": [
+      "is",
+      "was",
+      "will be",
+      "has"
+    ],
+    "answer": 1,
+    "explanation": "Geçmişte aktarılan sözlerde zaman genellikle bir derece geriye kayar: am/is → was."
+  },
+  {
+    "topic": "Question forms",
+    "level": "A2",
+    "question": "Where _____ you live?",
+    "options": [
+      "are",
+      "does",
+      "do",
+      "did"
+    ],
+    "answer": 2,
+    "explanation": "Present Simple'da you öznesiyle soru yardımcı fiili do kullanılır."
+  },
+  {
+    "topic": "Much/Many",
+    "level": "A2",
+    "question": "There isn't _____ milk left.",
+    "options": [
+      "many",
+      "a few",
+      "much",
+      "several"
+    ],
+    "answer": 2,
+    "explanation": "Milk sayılamaz isimdir; olumsuz cümlede miktar için much kullanılır."
+  },
+  {
+    "topic": "Too/Enough",
+    "level": "B1",
+    "question": "The box is _____ heavy for me to lift.",
+    "options": [
+      "too",
+      "enough",
+      "very enough",
+      "so enough"
+    ],
+    "answer": 0,
+    "explanation": "Too + adjective + to-infinitive, gerekenden fazla olup engel oluşturan durumu anlatır."
+  },
+  {
+    "topic": "Used to",
+    "level": "B1",
+    "question": "I _____ play football every weekend when I was a child.",
+    "options": [
+      "use to",
+      "used to",
+      "am used to",
+      "was use to"
+    ],
+    "answer": 1,
+    "explanation": "Geçmişte düzenli olup artık devam etmeyen alışkanlık için used to + V1 kullanılır."
+  },
+  {
+    "topic": "Relative clauses",
+    "level": "B1",
+    "question": "A doctor is someone _____ helps sick people.",
+    "options": [
+      "which",
+      "where",
+      "who",
+      "when"
+    ],
+    "answer": 2,
+    "explanation": "İnsanlar için özne konumunda who kullanılır."
+  },
+  {
+    "topic": "Present Perfect vs Past Simple",
+    "level": "B1",
+    "question": "_____ you ever been to Italy?",
+    "options": [
+      "Did",
+      "Have",
+      "Were",
+      "Do"
+    ],
+    "answer": 1,
+    "explanation": "Ever ile yaşam deneyimi sorulurken Present Perfect: Have you ever been...?"
+  },
+  {
+    "topic": "Future with will",
+    "level": "A2",
+    "question": "Don't worry. I _____ help you.",
+    "options": [
+      "am",
+      "will",
+      "did",
+      "have"
+    ],
+    "answer": 1,
+    "explanation": "Konuşma anında verilen söz/teklif için will + V1 kullanılır."
+  },
+  {
+    "topic": "Past Simple",
+    "level": "A2",
+    "question": "She didn't _____ the message.",
+    "options": [
+      "understood",
+      "understands",
+      "understand",
+      "understanding"
+    ],
+    "answer": 2,
+    "explanation": "Did/didn't sonrasında fiilin yalın hali V1 kullanılır."
+  },
+  {
+    "topic": "Present Simple",
+    "level": "A2",
+    "question": "Water _____ at 100°C at sea level.",
+    "options": [
+      "boil",
+      "boils",
+      "is boiling",
+      "boiled"
+    ],
+    "answer": 1,
+    "explanation": "Genel bilimsel gerçekler Present Simple ile anlatılır; water tekil kabul edilir, fiile -s gelir."
+  },
+  {
+    "topic": "Adverbs",
+    "level": "B1",
+    "question": "He speaks English _____.",
+    "options": [
+      "fluent",
+      "fluently",
+      "more fluent",
+      "fluency"
+    ],
+    "answer": 1,
+    "explanation": "Fiili nitelediği için speak fiilinden sonra zarf gerekir: fluently."
+  },
+  {
+    "topic": "Conditionals",
+    "level": "B2",
+    "question": "If you had told me, I _____ you.",
+    "options": [
+      "would help",
+      "will help",
+      "would have helped",
+      "helped"
+    ],
+    "answer": 2,
+    "explanation": "Third Conditional geçmişte gerçekleşmemiş koşul ve sonucunu anlatır: If + Past Perfect, would have + V3."
+  }
+]

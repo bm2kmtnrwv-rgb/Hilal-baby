@@ -71,6 +71,12 @@ button,input,select{font:inherit}button{cursor:pointer}main{max-width:760px;marg
  <div class="eyebrow">Active recall</div><h2 class="sectionTitle">Akıllı çalışma</h2><p class="sub">Hatırlamaya çalış, cevabını kontrol et ve tekrar aralığını performansına göre ayarla.</p>
  <div class="card" id="quizCard">
   <div class="row"><span class="tag" id="quizLevel">Kelime testi</span><span class="small" id="quizCount">Hazır</span></div>
+  <label class="label" for="quizMode">Çalışma türü</label>
+  <select class="field" id="quizMode">
+   <option value="vocab">Kelime testi</option><option value="grammar">Gramer ve zamanlar</option><option value="mixed">Karma sınav</option>
+  </select>
+  <label class="label" for="quizLevelFilter">Seviye</label>
+  <select class="field" id="quizLevelFilter"><option value="all">Tüm seviyeler</option><option>A2</option><option>B1</option><option>B2</option></select>
   <div class="progress"><span id="quizProgress"></span></div>
   <div class="label" id="quizLabel">İngilizce kelimenin Türkçe karşılığını seç</div>
   <h2 id="quizQuestion" style="font-size:28px;letter-spacing:-1px;margin:12px 0">Başlamak için hazır mısın?</h2>
@@ -111,7 +117,7 @@ function go(id){document.querySelectorAll('.section').forEach(x=>x.classList.tog
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
 function dailyWord(){if(!words.length)return null;const day=Math.floor(Date.now()/86400000);const pool=words.filter(w=>!state.learned.includes(w.id));return (pool.length?pool:words)[day%(pool.length||words.length)];}
 function renderHome(){const w=dailyWord();if(w){$('#dailyWord').textContent=w.word;$('#dailyTr').textContent=w.tr;$('#dailyLevel').textContent=w.level;$('#dailyIpa').textContent=w.ipa||w.pos||'';$('#dailyExample').textContent=w.example||'';$('#dailyExampleTr').textContent=w.exampleTr||'';$('#dailyFav').textContent=state.favorites.includes(w.id)?'★ Favori':'☆ Favori';$('#dailyLearn').textContent=state.learned.includes(w.id)?'Öğrenildi ✓':'Öğrendim';$('#dailyLearn').onclick=()=>{if(!state.learned.includes(w.id))state.learned.push(w.id);schedule(w,1);markStudy();renderAll();};$('#dailyFav').onclick=()=>{toggleFav(w);renderAll();};$('#dailyNext').onclick=()=>{const next=words[(words.indexOf(w)+1)%words.length];state.dailyOverride=next.id;showWord(next);};}$('#statLearned').textContent=state.learned.length;$('#statDue').textContent=words.filter(due).length;$('#statStreak').textContent=state.streak||0;}
-function showWord(w){if(!w)return;$('#modalContent').innerHTML=`<div class="eyebrow">${esc(w.level)} · ${esc(w.pos)}</div><h2 style="font-size:34px;margin:10px 0 3px">${esc(w.word)}</h2><div class="small">${esc(w.ipa||'')}</div><h3 style="color:var(--gold)">${esc(w.tr)}</h3><div class="label">Örnek cümle</div><p>${esc(w.example)}</p><p class="small">${esc(w.exampleTr)}</p><div class="label">Kullanım notu</div><p class="small">${esc(w.usage||w.notes||'')}</p><div class="label">İlişkili gramer</div><p class="small">${esc(w.grammar||'—')}</p><div class="actions"><button class="btn primary" onclick="toggleLearn(${Number(w.id)});closeModal();renderAll()">Öğrenildi olarak işaretle</button><button class="btn" onclick="toggleFav(byId(${Number(w.id)}));renderAll()">☆ Favori</button></div>`;$('#modal').classList.add('show');}
+function showWord(w){if(!w)return;$('#modalContent').innerHTML=`<div class="eyebrow">${esc(w.level)} · ${esc(w.pos)}</div><h2 style="font-size:34px;margin:10px 0 3px">${esc(w.word)}</h2><div class="small">${esc(w.ipa||'')}</div><h3 style="color:var(--gold)">${esc(w.tr)}</h3><div class="label">Örnek cümle</div><p>${esc(w.example)}</p><p class="small">${esc(w.exampleTr)}</p><div class="label">Kullanım notu</div><p class="small">${esc(w.usage||w.notes||'')}</p><div class="label">İlişkili gramer</div><p class="small">${esc(w.grammarTitle||w.grammar||'Genel kullanım')}</p><p class="small">${esc(w.grammarExplanation||'')}</p><div class="label">Kullanım kalıbı</div><div class="formula">${esc(w.grammarPattern||'')}</div>${w.grammarExample?`<div class="label">Gramer örneği</div><p>${esc(w.grammarExample)}</p><p class="small">${esc(w.grammarExampleTr||'')}</p>`:''}${w.verbFormNote?`<div class="label">Fiil biçimleri</div><p class="small">${esc(w.verbFormNote)}</p>`:''}<div class="actions"><button class="btn primary" onclick="toggleLearn(${Number(w.id)});closeModal();renderAll()">Öğrenildi olarak işaretle</button><button class="btn" onclick="toggleFav(byId(${Number(w.id)}));renderAll()">☆ Favori</button></div>`;$('#modal').classList.add('show');}
 function closeModal(){$('#modal').classList.remove('show');}
 $('#closeModal').onclick=closeModal;$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal();});
 function toggleLearn(id){state.learned=state.learned.includes(id)?state.learned.filter(x=>x!==id):[...state.learned,id];if(state.learned.includes(id))schedule(byId(id),1);markStudy();save();}
@@ -124,11 +130,649 @@ $('#grammarSearch').addEventListener('input',renderGrammar);
 function renderGrammar(){const q=$('#grammarSearch').value.toLowerCase();const a=grammar.filter(g=>(g.title+' '+g.tr+' '+g.desc).toLowerCase().includes(q));$('#grammarList').innerHTML=a.map(g=>`<button class="item" data-grammar="${esc(g.id)}"><span><b>${esc(g.title)}</b><small>${esc(g.tr)} · ${esc(g.desc)}</small></span><em>İncele</em></button>`).join('')||'<div class="empty">Konu bulunamadı.</div>';$('#grammarList').querySelectorAll('[data-grammar]').forEach(b=>b.onclick=()=>showGrammar(grammar.find(g=>g.id===b.dataset.grammar)));}
 function showGrammar(g){$('#modalContent').innerHTML=`<div class="eyebrow">Grammar academy</div><h2 style="font-size:29px;margin:10px 0">${esc(g.title)}</h2><div style="color:var(--gold);font-weight:700">${esc(g.tr)}</div><p class="small">${esc(g.desc)}</p><div class="label">Cümle yapısı</div><div class="formula">${esc(g.form)}</div><div class="label">Örnek</div><p>${esc(g.example)}</p><p class="small">${esc(g.exampleTr)}</p><div class="label">Olumsuz ve soru</div><p class="small">${esc(g.details)}</p><div class="label">Önemli ipucu</div><p class="small">${esc(g.tip)}</p>`;$('#modal').classList.add('show');}
 function schedule(w,quality){const old=state.reviews[w.id]||{step:0};let step=quality>=3?Math.min(5,(old.step||0)+1):0;const days=quality>=3?[1,3,7,14,30,60][step]:0;const d=new Date();d.setDate(d.getDate()+days);state.reviews[w.id]={step,next:d.toLocaleDateString('en-CA'),last:today()};save();}
-let quiz=[],qi=0,current=null,answered=false;
-function startQuiz(){quiz=words.filter(due).sort(()=>Math.random()-.5).slice(0,10);if(!quiz.length)quiz=words.slice().sort(()=>Math.random()-.5).slice(0,10);qi=0;$('#quizStart').style.display='none';$('#quizNext').style.display='';showQuestion();}
-function showQuestion(){answered=false;current=quiz[qi];$('#quizCount').textContent=`${qi+1} / ${quiz.length}`;$('#quizProgress').style.width=(qi/quiz.length*100)+'%';$('#quizLevel').textContent=current.level;$('#quizLabel').textContent='Bu kelimenin Türkçe karşılığını seç';$('#quizQuestion').textContent=current.word;$('#quizFeedback').textContent='';const opts=[current.tr];while(opts.length<4){const x=words[Math.floor(Math.random()*words.length)].tr;if(!opts.includes(x))opts.push(x);}opts.sort(()=>Math.random()-.5);$('#quizOptions').innerHTML=opts.map(x=>`<button class="quizOption" data-answer="${esc(x)}">${esc(x)}</button>`).join('');$('#quizOptions').querySelectorAll('button').forEach(b=>b.onclick=()=>answer(b.dataset.answer,b));$('#quizNext').textContent=qi===quiz.length-1?'Sonuçları gör':'Sonraki →';}
-function answer(v,b){if(answered)return;answered=true;const ok=v===current.tr;state.stats[ok?'right':'wrong']++;schedule(current,ok?4:1);if(ok)state.learned=state.learned.includes(current.id)?state.learned:[...state.learned,current.id];markStudy();$('#quizOptions').querySelectorAll('button').forEach(x=>{if(x.dataset.answer===current.tr)x.classList.add('correct');else if(x===b)x.classList.add('wrong');});$('#quizFeedback').textContent=ok?'Doğru. Harika!':`Doğru cevap: ${current.tr}. Bu kelime kısa süre içinde yeniden karşına çıkacak.`;renderHome();}
-function nextQuestion(){if(!quiz.length)return;if(qi<quiz.length-1){qi++;showQuestion();}else{$('#quizQuestion').textContent='Çalışma tamamlandı';$('#quizOptions').innerHTML='';$('#quizFeedback').textContent=`${quiz.length} soruluk oturum bitti. İlerlemeni kontrol edebilirsin.`;$('#quizProgress').style.width='100%';$('#quizNext').style.display='none';$('#quizStart').style.display='';$('#quizStart').textContent='Yeni çalışma';quiz=[];}}
+const grammarQuestions=[
+  {
+    "topic": "Present Simple",
+    "level": "A2",
+    "question": "She _____ coffee every morning.",
+    "options": [
+      "drink",
+      "drinks",
+      "is drinking",
+      "drank"
+    ],
+    "answer": 1,
+    "explanation": "Her morning alışkanlığı anlatılıyor. Present Simple kullanılır; She ile olumlu cümlede fiile -s gelir."
+  },
+  {
+    "topic": "Present Simple",
+    "level": "A2",
+    "question": "They _____ in Istanbul.",
+    "options": [
+      "lives",
+      "living",
+      "live",
+      "are live"
+    ],
+    "answer": 2,
+    "explanation": "They çoğul öznesiyle Present Simple fiilinin yalın hali live kullanılır."
+  },
+  {
+    "topic": "Present Simple",
+    "level": "A2",
+    "question": "_____ he work on Saturdays?",
+    "options": [
+      "Do",
+      "Does",
+      "Is",
+      "Has"
+    ],
+    "answer": 1,
+    "explanation": "He ile Present Simple soru yapısı Does + özne + V1 şeklindedir."
+  },
+  {
+    "topic": "Present Continuous",
+    "level": "A2",
+    "question": "Look! The baby _____.",
+    "options": [
+      "sleeps",
+      "slept",
+      "is sleeping",
+      "sleep"
+    ],
+    "answer": 2,
+    "explanation": "Look! şu anda görülen eylemi işaret eder. Present Continuous: am/is/are + V-ing."
+  },
+  {
+    "topic": "Present Continuous",
+    "level": "A2",
+    "question": "I _____ dinner right now.",
+    "options": [
+      "cook",
+      "cooked",
+      "am cooking",
+      "cooks"
+    ],
+    "answer": 2,
+    "explanation": "Right now şu anı belirtir; I am + cooking kullanılır."
+  },
+  {
+    "topic": "Past Simple",
+    "level": "A2",
+    "question": "We _____ our grandparents yesterday.",
+    "options": [
+      "visit",
+      "visited",
+      "have visit",
+      "are visiting"
+    ],
+    "answer": 1,
+    "explanation": "Yesterday bitmiş geçmiş zamanı gösterir. Düzenli fiil visit → visited."
+  },
+  {
+    "topic": "Past Simple",
+    "level": "A2",
+    "question": "He _____ to Ankara last week.",
+    "options": [
+      "go",
+      "goes",
+      "went",
+      "has gone"
+    ],
+    "answer": 2,
+    "explanation": "Last week bitmiş geçmiş zaman ifadesidir. Go fiilinin V2 biçimi went'tir."
+  },
+  {
+    "topic": "Past Simple",
+    "level": "A2",
+    "question": "_____ you see that film last night?",
+    "options": [
+      "Did",
+      "Do",
+      "Have",
+      "Were"
+    ],
+    "answer": 0,
+    "explanation": "Past Simple soruda Did + özne + V1 kullanılır; saw değil see gelir."
+  },
+  {
+    "topic": "Past Continuous",
+    "level": "B1",
+    "question": "At 9 p.m. yesterday, I _____ a book.",
+    "options": [
+      "read",
+      "was reading",
+      "am reading",
+      "have read"
+    ],
+    "answer": 1,
+    "explanation": "Geçmişte belirli bir anda devam eden eylem: was/were + V-ing."
+  },
+  {
+    "topic": "Past Continuous",
+    "level": "B1",
+    "question": "They _____ when the phone rang.",
+    "options": [
+      "slept",
+      "were sleeping",
+      "are sleeping",
+      "have slept"
+    ],
+    "answer": 1,
+    "explanation": "Uzun süren arka plan eylemi Past Continuous, araya giren kısa olay Past Simple olur."
+  },
+  {
+    "topic": "Present Perfect",
+    "level": "B1",
+    "question": "I _____ never _____ sushi.",
+    "options": [
+      "did / eat",
+      "have / eaten",
+      "am / eating",
+      "was / eat"
+    ],
+    "answer": 1,
+    "explanation": "Deneyim anlatan never ile Present Perfect: have/has + V3. Eat'in V3 biçimi eaten."
+  },
+  {
+    "topic": "Present Perfect",
+    "level": "B1",
+    "question": "She _____ already finished her homework.",
+    "options": [
+      "have",
+      "has",
+      "is",
+      "did"
+    ],
+    "answer": 1,
+    "explanation": "She ile yardımcı fiil has kullanılır: has + V3."
+  },
+  {
+    "topic": "Present Perfect",
+    "level": "B1",
+    "question": "We _____ here since 2020.",
+    "options": [
+      "lived",
+      "live",
+      "have lived",
+      "are living"
+    ],
+    "answer": 2,
+    "explanation": "Since başlangıç noktasını belirtir; geçmişten bugüne süren durum için Present Perfect uygundur."
+  },
+  {
+    "topic": "Present Perfect vs Past Simple",
+    "level": "B1",
+    "question": "I _____ him yesterday.",
+    "options": [
+      "have seen",
+      "saw",
+      "see",
+      "am seeing"
+    ],
+    "answer": 1,
+    "explanation": "Yesterday belirli ve bitmiş geçmiş zaman verir; Past Simple saw gerekir."
+  },
+  {
+    "topic": "Future with will",
+    "level": "A2",
+    "question": "I think it _____ tomorrow.",
+    "options": [
+      "rains",
+      "rained",
+      "will rain",
+      "is rain"
+    ],
+    "answer": 2,
+    "explanation": "Tahminlerde will + V1 kullanılır."
+  },
+  {
+    "topic": "Future with going to",
+    "level": "A2",
+    "question": "Look at those clouds! It _____ rain.",
+    "options": [
+      "is going to",
+      "will to",
+      "going",
+      "is"
+    ],
+    "answer": 0,
+    "explanation": "Görünen kanıta dayalı tahmin için be going to + V1 kullanılır."
+  },
+  {
+    "topic": "Future forms",
+    "level": "B1",
+    "question": "We _____ the dentist at 3 p.m. tomorrow. It's arranged.",
+    "options": [
+      "see",
+      "are seeing",
+      "saw",
+      "have seen"
+    ],
+    "answer": 1,
+    "explanation": "Önceden ayarlanmış yakın gelecek planlarında Present Continuous kullanılabilir."
+  },
+  {
+    "topic": "Articles",
+    "level": "A2",
+    "question": "She is _____ honest person.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "—"
+    ],
+    "answer": 1,
+    "explanation": "Honest kelimesinde h sesi okunmaz; sesli sesle başladığı için an kullanılır."
+  },
+  {
+    "topic": "Articles",
+    "level": "A2",
+    "question": "I bought a book. _____ book is about history.",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "—"
+    ],
+    "answer": 2,
+    "explanation": "İlk cümlede tanıtılan kitap ikinci cümlede belirli hale gelir; the kullanılır."
+  },
+  {
+    "topic": "Countable nouns",
+    "level": "A2",
+    "question": "How _____ apples do we need?",
+    "options": [
+      "much",
+      "many",
+      "little",
+      "any of"
+    ],
+    "answer": 1,
+    "explanation": "Apples sayılabilir çoğul isimdir; soru miktarında How many kullanılır."
+  },
+  {
+    "topic": "Prepositions",
+    "level": "A2",
+    "question": "She is interested _____ art.",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "for"
+    ],
+    "answer": 2,
+    "explanation": "Interested in kalıplaşmış edat kullanımıdır."
+  },
+  {
+    "topic": "Gerund",
+    "level": "B1",
+    "question": "He enjoys _____ in the sea.",
+    "options": [
+      "swim",
+      "to swim",
+      "swimming",
+      "swam"
+    ],
+    "answer": 2,
+    "explanation": "Enjoy fiilinden sonra fiil-ing gelir: enjoys swimming."
+  },
+  {
+    "topic": "Infinitive",
+    "level": "B1",
+    "question": "They decided _____ early.",
+    "options": [
+      "leave",
+      "leaving",
+      "to leave",
+      "left"
+    ],
+    "answer": 2,
+    "explanation": "Decide fiilinden sonra to + V1 kullanılır."
+  },
+  {
+    "topic": "Modals",
+    "level": "A2",
+    "question": "You _____ wear a seat belt. It's the law.",
+    "options": [
+      "might",
+      "must",
+      "could",
+      "would"
+    ],
+    "answer": 1,
+    "explanation": "Yasal zorunluluk ve güçlü gereklilik için must kullanılır."
+  },
+  {
+    "topic": "Modals",
+    "level": "A2",
+    "question": "You look tired. You _____ get some rest.",
+    "options": [
+      "should",
+      "mustn't",
+      "can't",
+      "would"
+    ],
+    "answer": 0,
+    "explanation": "Tavsiye vermek için should + V1 kullanılır."
+  },
+  {
+    "topic": "Comparatives",
+    "level": "A2",
+    "question": "This exercise is _____ than the last one.",
+    "options": [
+      "easy",
+      "easier",
+      "easiest",
+      "more easy"
+    ],
+    "answer": 1,
+    "explanation": "Easy gibi -y ile biten sıfatlarda y → i dönüşür ve -er eklenir: easier."
+  },
+  {
+    "topic": "First Conditional",
+    "level": "B1",
+    "question": "If it _____, we'll cancel the picnic.",
+    "options": [
+      "will rain",
+      "rains",
+      "rained",
+      "is rain"
+    ],
+    "answer": 1,
+    "explanation": "First Conditional if yan cümlesinde Present Simple, ana cümlede will + V1 kullanılır."
+  },
+  {
+    "topic": "Passive Voice",
+    "level": "B1",
+    "question": "English _____ in many countries.",
+    "options": [
+      "speaks",
+      "is spoken",
+      "is speaking",
+      "spoke"
+    ],
+    "answer": 1,
+    "explanation": "Edilgen yapıda nesne özne olur; Present Simple passive: am/is/are + V3."
+  },
+  {
+    "topic": "Word order",
+    "level": "A2",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Always she is late.",
+      "She is always late.",
+      "She always late is.",
+      "She late is always."
+    ],
+    "answer": 1,
+    "explanation": "Sıklık zarfı be fiilinden sonra gelir: subject + be + adverb + complement."
+  },
+  {
+    "topic": "Pronouns",
+    "level": "A2",
+    "question": "This gift is for _____.",
+    "options": [
+      "I",
+      "my",
+      "me",
+      "mine"
+    ],
+    "answer": 2,
+    "explanation": "For edatından sonra nesne zamiri gerekir: me."
+  },
+  {
+    "topic": "There is/are",
+    "level": "A2",
+    "question": "_____ two chairs in the room.",
+    "options": [
+      "There is",
+      "There are",
+      "It is",
+      "They is"
+    ],
+    "answer": 1,
+    "explanation": "Two chairs çoğul olduğu için There are kullanılır."
+  },
+  {
+    "topic": "Past Perfect",
+    "level": "B2",
+    "question": "When we arrived, the film _____.",
+    "options": [
+      "already started",
+      "has already started",
+      "had already started",
+      "was already start"
+    ],
+    "answer": 2,
+    "explanation": "Geçmişteki başka bir olaydan daha önce tamamlanan eylem Past Perfect: had + V3."
+  },
+  {
+    "topic": "Present Perfect Continuous",
+    "level": "B2",
+    "question": "She _____ for three hours, so she's tired.",
+    "options": [
+      "studies",
+      "has been studying",
+      "is study",
+      "had study"
+    ],
+    "answer": 1,
+    "explanation": "Geçmişte başlayıp şimdiye kadar devam eden ve süresi vurgulanan eylem: has/have been + V-ing."
+  },
+  {
+    "topic": "Second Conditional",
+    "level": "B2",
+    "question": "If I _____ more time, I would learn another language.",
+    "options": [
+      "have",
+      "will have",
+      "had",
+      "would have"
+    ],
+    "answer": 2,
+    "explanation": "Second Conditional'da if yan cümlesi Past Simple, ana cümle would + V1 olur."
+  },
+  {
+    "topic": "Reported Speech",
+    "level": "B2",
+    "question": "He said that he _____ busy.",
+    "options": [
+      "is",
+      "was",
+      "will be",
+      "has"
+    ],
+    "answer": 1,
+    "explanation": "Geçmişte aktarılan sözlerde zaman genellikle bir derece geriye kayar: am/is → was."
+  },
+  {
+    "topic": "Question forms",
+    "level": "A2",
+    "question": "Where _____ you live?",
+    "options": [
+      "are",
+      "does",
+      "do",
+      "did"
+    ],
+    "answer": 2,
+    "explanation": "Present Simple'da you öznesiyle soru yardımcı fiili do kullanılır."
+  },
+  {
+    "topic": "Much/Many",
+    "level": "A2",
+    "question": "There isn't _____ milk left.",
+    "options": [
+      "many",
+      "a few",
+      "much",
+      "several"
+    ],
+    "answer": 2,
+    "explanation": "Milk sayılamaz isimdir; olumsuz cümlede miktar için much kullanılır."
+  },
+  {
+    "topic": "Too/Enough",
+    "level": "B1",
+    "question": "The box is _____ heavy for me to lift.",
+    "options": [
+      "too",
+      "enough",
+      "very enough",
+      "so enough"
+    ],
+    "answer": 0,
+    "explanation": "Too + adjective + to-infinitive, gerekenden fazla olup engel oluşturan durumu anlatır."
+  },
+  {
+    "topic": "Used to",
+    "level": "B1",
+    "question": "I _____ play football every weekend when I was a child.",
+    "options": [
+      "use to",
+      "used to",
+      "am used to",
+      "was use to"
+    ],
+    "answer": 1,
+    "explanation": "Geçmişte düzenli olup artık devam etmeyen alışkanlık için used to + V1 kullanılır."
+  },
+  {
+    "topic": "Relative clauses",
+    "level": "B1",
+    "question": "A doctor is someone _____ helps sick people.",
+    "options": [
+      "which",
+      "where",
+      "who",
+      "when"
+    ],
+    "answer": 2,
+    "explanation": "İnsanlar için özne konumunda who kullanılır."
+  },
+  {
+    "topic": "Present Perfect vs Past Simple",
+    "level": "B1",
+    "question": "_____ you ever been to Italy?",
+    "options": [
+      "Did",
+      "Have",
+      "Were",
+      "Do"
+    ],
+    "answer": 1,
+    "explanation": "Ever ile yaşam deneyimi sorulurken Present Perfect: Have you ever been...?"
+  },
+  {
+    "topic": "Future with will",
+    "level": "A2",
+    "question": "Don't worry. I _____ help you.",
+    "options": [
+      "am",
+      "will",
+      "did",
+      "have"
+    ],
+    "answer": 1,
+    "explanation": "Konuşma anında verilen söz/teklif için will + V1 kullanılır."
+  },
+  {
+    "topic": "Past Simple",
+    "level": "A2",
+    "question": "She didn't _____ the message.",
+    "options": [
+      "understood",
+      "understands",
+      "understand",
+      "understanding"
+    ],
+    "answer": 2,
+    "explanation": "Did/didn't sonrasında fiilin yalın hali V1 kullanılır."
+  },
+  {
+    "topic": "Present Simple",
+    "level": "A2",
+    "question": "Water _____ at 100°C at sea level.",
+    "options": [
+      "boil",
+      "boils",
+      "is boiling",
+      "boiled"
+    ],
+    "answer": 1,
+    "explanation": "Genel bilimsel gerçekler Present Simple ile anlatılır; water tekil kabul edilir, fiile -s gelir."
+  },
+  {
+    "topic": "Adverbs",
+    "level": "B1",
+    "question": "He speaks English _____.",
+    "options": [
+      "fluent",
+      "fluently",
+      "more fluent",
+      "fluency"
+    ],
+    "answer": 1,
+    "explanation": "Fiili nitelediği için speak fiilinden sonra zarf gerekir: fluently."
+  },
+  {
+    "topic": "Conditionals",
+    "level": "B2",
+    "question": "If you had told me, I _____ you.",
+    "options": [
+      "would help",
+      "will help",
+      "would have helped",
+      "helped"
+    ],
+    "answer": 2,
+    "explanation": "Third Conditional geçmişte gerçekleşmemiş koşul ve sonucunu anlatır: If + Past Perfect, would have + V3."
+  }
+];
+let quiz=[],qi=0,current=null,answered=false,quizMode='vocab';
+function startQuiz(){
+ quizMode=$('#quizMode').value;
+ const level=$('#quizLevelFilter').value;
+ if(quizMode==='vocab'){
+  let pool=words.filter(w=>(level==='all'||w.level===level)&&due(w));
+  if(!pool.length)pool=words.filter(w=>level==='all'||w.level===level);
+  quiz=pool.sort(()=>Math.random()-.5).slice(0,10).map(w=>({kind:'vocab',level:w.level,question:w.word,options:makeVocabOptions(w),answer:w.tr,explanation:`${w.word}: ${w.tr}. ${w.usage||w.notes||''}`,word:w}));
+ }else{
+  let pool=grammarQuestions.filter(q=>level==='all'||q.level===level);
+  if(quizMode==='mixed'){
+   let vocabPool=words.filter(w=>level==='all'||w.level===level).sort(()=>Math.random()-.5).slice(0,5).map(w=>({kind:'vocab',level:w.level,question:w.word,options:makeVocabOptions(w),answer:w.tr,explanation:`${w.word}: ${w.tr}. ${w.usage||w.notes||''}`,word:w}));
+   pool=pool.sort(()=>Math.random()-.5).slice(0,5).concat(vocabPool);
+  }else pool=pool.sort(()=>Math.random()-.5).slice(0,10);
+  quiz=pool.sort(()=>Math.random()-.5).slice(0,10);
+ }
+ qi=0;$('#quizStart').style.display='none';$('#quizNext').style.display='';showQuestion();
+}
+function makeVocabOptions(w){
+ const opts=[w.tr];let tries=0;
+ while(opts.length<4&&tries++<100){const x=words[Math.floor(Math.random()*words.length)].tr;if(x&&!opts.includes(x))opts.push(x);}
+ return opts.sort(()=>Math.random()-.5);
+}
+function showQuestion(){
+ answered=false;current=quiz[qi];$('#quizCount').textContent=`${qi+1} / ${quiz.length}`;
+ $('#quizProgress').style.width=(qi/quiz.length*100)+'%';$('#quizLevel').textContent=(current.level||'A2')+' · '+(current.kind==='vocab'?'Kelime':current.topic);
+ $('#quizLabel').textContent=current.kind==='vocab'?'Bu kelimenin Türkçe karşılığını seç':current.topic+' · Doğru seçeneği bul';
+ $('#quizQuestion').textContent=current.question;$('#quizFeedback').textContent='';
+ const opts=current.options.slice().sort(()=>Math.random()-.5);
+ $('#quizOptions').innerHTML=opts.map(x=>`<button class="quizOption" data-answer="${esc(x)}">${esc(x)}</button>`).join('');
+ $('#quizOptions').querySelectorAll('button').forEach(b=>b.onclick=()=>answer(b.dataset.answer,b));
+ $('#quizNext').textContent=qi===quiz.length-1?'Sonuçları gör':'Sonraki →';
+}
+function answer(v,b){
+ if(answered)return;answered=true;const ok=v===current.answer;
+ state.stats[ok?'right':'wrong']++;if(current.kind==='vocab'&&current.word){schedule(current.word,ok?4:1);if(ok)state.learned=state.learned.includes(current.word.id)?state.learned:[...state.learned,current.word.id];}
+ markStudy();$('#quizOptions').querySelectorAll('button').forEach(x=>{if(x.dataset.answer===current.answer)x.classList.add('correct');else if(x===b)x.classList.add('wrong');});
+ $('#quizFeedback').textContent=(ok?'Doğru! ':'Tekrar inceleyelim. ')+current.explanation;renderHome();
+}
+function nextQuestion(){
+ if(!quiz.length)return;if(qi<quiz.length-1){qi++;showQuestion();}
+ else{$('#quizQuestion').textContent='Çalışma tamamlandı';$('#quizOptions').innerHTML='';$('#quizFeedback').textContent=`${quiz.length} soruluk oturum bitti. Doğru: ${state.stats.right||0} · Yanlış: ${state.stats.wrong||0}. Açıklamaları inceleyerek tekrar et.`;$('#quizProgress').style.width='100%';$('#quizNext').style.display='none';$('#quizStart').style.display='';$('#quizStart').textContent='Yeni çalışma';quiz=[];}
+}
 $('#quizStart').onclick=startQuiz;$('#quizNext').onclick=nextQuestion;
 function renderProgress(){const right=state.stats.right||0,wrong=state.stats.wrong||0;$('#pLearned').textContent=state.learned.length;$('#pFav').textContent=state.favorites.length;$('#pAccuracy').textContent=right+wrong?Math.round(right/(right+wrong)*100)+'%':'—';$('#levelStats').innerHTML=['A1','A2','B1','B2','C1','C2'].map(l=>{const n=words.filter(w=>w.level===l).length;const pct=words.length?Math.round(n/words.length*100):0;return `<div style="margin:12px 0"><div class="row"><span class="small">${l}</span><span class="small">${n} kelime</span></div><div class="progress"><span style="width:${pct}%"></span></div></div>`}).join('');}
 $('#exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify({state,exportedAt:new Date().toISOString()},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='wordly-yedek.json';a.click();URL.revokeObjectURL(a.href);};

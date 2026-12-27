@@ -54,3 +54,12 @@ The 1,000 additions consist of 922 single-word entries and 78 common everyday ex
 
 ### B1 örnek cümle iyileştirmesi
 B1 paketindeki örnekler kelime türüne göre yeniden düzenlendi; fiil, isim, sıfat ve kalıp ifadeler için ayrı örnek/kullanım açıklamaları eklendi.
+
+
+## Wordly 3.4 – Grammar & Tenses Update
+- Preserves the original 2,578 vocabulary entries and the existing app structure.
+- Adds grammar title, explanation, usage pattern, and grammar example metadata to every vocabulary entry.
+- Expands the word detail view with grammar explanation and usage pattern.
+- Adds selectable practice modes: vocabulary, grammar & tenses, and mixed exam.
+- Includes A2/B1/B2 grammar questions with Turkish explanations for the correct answer.
+- Adds a standalone `grammar-questions.json` question bank.
