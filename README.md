@@ -70,3 +70,11 @@ B1 paketindeki örnekler kelime türüne göre yeniden düzenlendi; fiil, isim, 
 - Correct answers are stored and checked as exact option text (not numeric option indexes).
 - Answer comparison trims accidental surrounding whitespace.
 - Grammar, tense, vocabulary and mixed practice modes remain available.
+
+
+## Wordly 3.6 – İleri Gramer Meydan Okuma
+- Soru havuzu 138 sorudan 257 soruya çıkarıldı.
+- Yeni sorular özellikle B2 düzeyinde; inversion, mixed conditionals, perfect modals, passive infinitives, gerund/infinitive, relative clauses, advanced connectors ve collocations konularını kapsar.
+- Her soruda doğru cevap ve Türkçe açıklama bulunur.
+- Önceki kelime hazinesi ve mevcut özellikler korunmuştur.
+- Güncelleme sonrası PWA önbelleği için sürüm anahtarı yenilenmiştir.

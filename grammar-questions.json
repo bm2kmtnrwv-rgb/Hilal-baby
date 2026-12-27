@@ -1611,20 +1611,6 @@
   },
   {
     "topic": "Word order",
-    "level": "A2",
-    "question": "Choose the correct sentence.",
-    "options": [
-      "She goes always by bus.",
-      "She always goes by bus.",
-      "Always she goes by bus.",
-      "She goes by always bus."
-    ],
-    "answer": "She always goes by bus.",
-    "answerIndex": 1,
-    "explanation": "Sıklık zarfı ana fiilden önce gelir: She always goes."
-  },
-  {
-    "topic": "Word order",
     "level": "B1",
     "question": "I have _____ seen that movie.",
     "options": [
@@ -1930,5 +1916,1685 @@
     "answer": "working",
     "answerIndex": 1,
     "explanation": "Get used to + V-ing yeni bir duruma alışmayı anlatır."
+  },
+  {
+    "topic": "Perfect Tenses & Time Relationships",
+    "level": "B2",
+    "question": "By the time the guests arrived, we _____ dinner.",
+    "options": [
+      "have already served",
+      "were already serving",
+      "already serve",
+      "had already served"
+    ],
+    "answer": "had already served",
+    "explanation": "Past perfect: başka bir geçmiş olaydan önce tamamlanan eylem.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Perfect Tenses & Time Relationships",
+    "level": "B2",
+    "question": "I _____ this report for three hours, and I still haven’t finished it.",
+    "options": [
+      "am writing",
+      "had written",
+      "write",
+      "have been writing"
+    ],
+    "answer": "have been writing",
+    "explanation": "Present perfect continuous: geçmişte başlayıp şimdiye kadar süren ve devam eden süreç.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Perfect Tenses & Time Relationships",
+    "level": "B2",
+    "question": "She _____ in Madrid for five years before she moved to Lisbon.",
+    "options": [
+      "had lived",
+      "has lived",
+      "was living",
+      "lives"
+    ],
+    "answer": "had lived",
+    "explanation": "Past perfect, taşınmadan önceki dönemi anlatır.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Perfect Tenses & Time Relationships",
+    "level": "B2",
+    "question": "This time next week, we _____ on a beach in Antalya.",
+    "options": [
+      "will be relaxing",
+      "are relaxed",
+      "relax",
+      "will have relaxed"
+    ],
+    "answer": "will be relaxing",
+    "explanation": "Future continuous: gelecekte belirli bir anda devam ediyor olacak eylem.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Perfect Tenses & Time Relationships",
+    "level": "B2",
+    "question": "By 2030, scientists _____ a more effective treatment.",
+    "options": [
+      "will develop",
+      "are developing",
+      "will have developed",
+      "have develop"
+    ],
+    "answer": "will have developed",
+    "explanation": "Future perfect: gelecekteki bir tarihe kadar tamamlanmış olacak eylem.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Perfect Tenses & Time Relationships",
+    "level": "B2",
+    "question": "He looked exhausted because he _____ all night.",
+    "options": [
+      "has studied",
+      "will study",
+      "had been studying",
+      "studies"
+    ],
+    "answer": "had been studying",
+    "explanation": "Past perfect continuous: geçmişteki bir ana kadar devam etmiş süreç ve sonucu.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Perfect Tenses & Time Relationships",
+    "level": "B2",
+    "question": "I _____ her since we graduated, so I was delighted to see her.",
+    "options": [
+      "haven’t seen",
+      "wasn’t seeing",
+      "didn’t see",
+      "hadn’t seen"
+    ],
+    "answer": "hadn’t seen",
+    "explanation": "Geçmişteki karşılaşmaya kadar görüşmeme: past perfect.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Perfect Tenses & Time Relationships",
+    "level": "B2",
+    "question": "The train _____ at 6:15 tomorrow morning.",
+    "options": [
+      "is leave",
+      "leave",
+      "leaves",
+      "will leaving"
+    ],
+    "answer": "leaves",
+    "explanation": "Saatli tarifeler için Present Simple kullanılabilir.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Perfect Tenses & Time Relationships",
+    "level": "B2",
+    "question": "When I called, they _____ the final arrangements.",
+    "options": [
+      "were making",
+      "had make",
+      "make",
+      "have made"
+    ],
+    "answer": "were making",
+    "explanation": "Geçmişte arama anında sürmekte olan eylem: Past Continuous.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Perfect Tenses & Time Relationships",
+    "level": "B2",
+    "question": "By the time you get home, I _____ the kitchen.",
+    "options": [
+      "will be clean",
+      "have cleaning",
+      "cleaned",
+      "will have cleaned"
+    ],
+    "answer": "will have cleaned",
+    "explanation": "Gelecekteki başka bir ana kadar bitmiş eylem: Future Perfect.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Advanced Conditionals & Wish",
+    "level": "B2",
+    "question": "If I _____ about the traffic, I would have left earlier.",
+    "options": [
+      "have known",
+      "had known",
+      "would know",
+      "knew"
+    ],
+    "answer": "had known",
+    "explanation": "Third conditional: If + Past Perfect, would have + V3.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Advanced Conditionals & Wish",
+    "level": "B2",
+    "question": "If she were more patient, she _____ a better manager.",
+    "options": [
+      "would have been",
+      "would be",
+      "will be",
+      "is"
+    ],
+    "answer": "would be",
+    "explanation": "Second conditional: varsayımsal şimdiki durum.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Advanced Conditionals & Wish",
+    "level": "B2",
+    "question": "If you _____ the instructions carefully, you wouldn’t be making this mistake now.",
+    "options": [
+      "read",
+      "had read",
+      "have read",
+      "would read"
+    ],
+    "answer": "had read",
+    "explanation": "Mixed conditional: geçmişteki koşulun şimdiki sonucunu anlatır.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Advanced Conditionals & Wish",
+    "level": "B2",
+    "question": "Unless the figures _____, the proposal will be rejected.",
+    "options": [
+      "are revised",
+      "will revise",
+      "would be revising",
+      "revised"
+    ],
+    "answer": "are revised",
+    "explanation": "Unless = if not; koşul cümlesinde gelecek anlamında Present Simple/Passive.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Conditionals & Wish",
+    "level": "B2",
+    "question": "Had I _____ about the change, I would have informed everyone.",
+    "options": [
+      "known",
+      "knowing",
+      "knew",
+      "know"
+    ],
+    "answer": "known",
+    "explanation": "Had I known = If I had known; devrik third conditional.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Conditionals & Wish",
+    "level": "B2",
+    "question": "Were the company _____ its prices, demand might increase.",
+    "options": [
+      "lower",
+      "to lower",
+      "lowered",
+      "lowering"
+    ],
+    "answer": "to lower",
+    "explanation": "Were + subject + to infinitive: resmi ikinci koşul devriği.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Advanced Conditionals & Wish",
+    "level": "B2",
+    "question": "I wish I _____ so much money on things I didn’t need.",
+    "options": [
+      "wouldn’t spend",
+      "hadn’t spent",
+      "haven’t spent",
+      "don’t spend"
+    ],
+    "answer": "hadn’t spent",
+    "explanation": "Geçmiş pişmanlığı: wish + Past Perfect.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Advanced Conditionals & Wish",
+    "level": "B2",
+    "question": "If only he _____ interrupting people during meetings.",
+    "options": [
+      "had stopped",
+      "stops",
+      "will stop",
+      "would stop"
+    ],
+    "answer": "would stop",
+    "explanation": "Rahatsız edici davranışın değişmesini isteme: if only + would.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Advanced Conditionals & Wish",
+    "level": "B2",
+    "question": "But for your advice, I _____ the wrong decision.",
+    "options": [
+      "would have made",
+      "will make",
+      "made",
+      "would make"
+    ],
+    "answer": "would have made",
+    "explanation": "But for = if it hadn’t been for; geçmiş varsayım.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Conditionals & Wish",
+    "level": "B2",
+    "question": "Should you _____ any difficulties, contact the support team.",
+    "options": [
+      "to encounter",
+      "encounter",
+      "encountered",
+      "encountering"
+    ],
+    "answer": "encounter",
+    "explanation": "Should + subject + base verb: resmi koşul devriği.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Inversion & Emphasis",
+    "level": "B2",
+    "question": "Rarely _____ such a convincing performance.",
+    "options": [
+      "I had saw",
+      "I saw",
+      "I have seen",
+      "have I seen"
+    ],
+    "answer": "have I seen",
+    "explanation": "Rarely cümle başındaysa yardımcı fiil özneden önce gelir.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Inversion & Emphasis",
+    "level": "B2",
+    "question": "Not only _____ the deadline, but she also exceeded expectations.",
+    "options": [
+      "has she meet",
+      "she did meet",
+      "she met",
+      "did she meet"
+    ],
+    "answer": "did she meet",
+    "explanation": "Not only başta: devrik yapı; Past Simple için did + subject + V1.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Inversion & Emphasis",
+    "level": "B2",
+    "question": "No sooner _____ the meeting started than the fire alarm went off.",
+    "options": [
+      "was",
+      "has",
+      "had",
+      "did"
+    ],
+    "answer": "had",
+    "explanation": "No sooner + Past Perfect inversion + than.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Inversion & Emphasis",
+    "level": "B2",
+    "question": "Under no circumstances _____ confidential information.",
+    "options": [
+      "should you share",
+      "you will sharing",
+      "you share",
+      "you should share"
+    ],
+    "answer": "should you share",
+    "explanation": "Olumsuz kısıtlayıcı ifade başta: inversion.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Inversion & Emphasis",
+    "level": "B2",
+    "question": "Only after the interview _____ how competitive the position was.",
+    "options": [
+      "did I realise",
+      "I had realise",
+      "I realised",
+      "have I realise"
+    ],
+    "answer": "did I realise",
+    "explanation": "Only after başta olduğunda ana cümlede inversion.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Inversion & Emphasis",
+    "level": "B2",
+    "question": "Hardly _____ down when the phone rang.",
+    "options": [
+      "had I sat",
+      "did I sat",
+      "I had sat",
+      "have I sat"
+    ],
+    "answer": "had I sat",
+    "explanation": "Hardly + Past Perfect inversion + when.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Inversion & Emphasis",
+    "level": "B2",
+    "question": "Little _____ that the decision would change her career.",
+    "options": [
+      "she knew",
+      "did she know",
+      "does she knew",
+      "had she knows"
+    ],
+    "answer": "did she know",
+    "explanation": "Little başta: did + subject + base verb.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Inversion & Emphasis",
+    "level": "B2",
+    "question": "So demanding _____ the course that many students dropped out.",
+    "options": [
+      "has been",
+      "it was",
+      "was",
+      "were"
+    ],
+    "answer": "was",
+    "explanation": "So + adjective başta: be + subject inversion.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Inversion & Emphasis",
+    "level": "B2",
+    "question": "At no point _____ permission to publish the recording.",
+    "options": [
+      "he was given",
+      "did he gave",
+      "he gave",
+      "was he given"
+    ],
+    "answer": "was he given",
+    "explanation": "At no point başta: passive inversion.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Inversion & Emphasis",
+    "level": "B2",
+    "question": "Not until the data was analysed _____ the cause of the problem.",
+    "options": [
+      "they did identified",
+      "have they identify",
+      "did they identify",
+      "they identified"
+    ],
+    "answer": "did they identify",
+    "explanation": "Not until başta: ana cümlede inversion.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Modal Verbs: Deduction & Regret",
+    "level": "B2",
+    "question": "You _____ the email; I sent it to the wrong address.",
+    "options": [
+      "couldn’t receive",
+      "can’t have received",
+      "shouldn’t receive",
+      "mustn’t receive"
+    ],
+    "answer": "can’t have received",
+    "explanation": "Geçmişte imkânsızlık/olumsuz çıkarım: can’t have + V3.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Modal Verbs: Deduction & Regret",
+    "level": "B2",
+    "question": "She _____ the announcement; she was sitting in the front row.",
+    "options": [
+      "can have heard",
+      "must hear",
+      "must have heard",
+      "should hear"
+    ],
+    "answer": "must have heard",
+    "explanation": "Geçmişe dair güçlü çıkarım: must have + V3.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Modal Verbs: Deduction & Regret",
+    "level": "B2",
+    "question": "You _____ me earlier; I could have helped.",
+    "options": [
+      "should tell",
+      "had to tell",
+      "must tell",
+      "should have told"
+    ],
+    "answer": "should have told",
+    "explanation": "Geçmişte yapılması gereken ama yapılmayan eylem: should have + V3.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Modal Verbs: Deduction & Regret",
+    "level": "B2",
+    "question": "They _____ the meeting; the decision had already been made.",
+    "options": [
+      "didn’t need attend",
+      "could attend",
+      "needn’t have attended",
+      "mustn’t attend"
+    ],
+    "answer": "needn’t have attended",
+    "explanation": "Needn’t have + V3, yapılmış ama gereksiz olmuş eylemi anlatır.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Modal Verbs: Deduction & Regret",
+    "level": "B2",
+    "question": "He _____ the whole story; he wasn’t even there.",
+    "options": [
+      "should know",
+      "would know",
+      "must have known",
+      "can’t have known"
+    ],
+    "answer": "can’t have known",
+    "explanation": "Kanıtla çelişen geçmiş çıkarımı: can’t have + V3.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Modal Verbs: Deduction & Regret",
+    "level": "B2",
+    "question": "We _____ a taxi; the hotel was within walking distance.",
+    "options": [
+      "should take",
+      "mustn’t take",
+      "needn’t have taken",
+      "couldn’t take"
+    ],
+    "answer": "needn’t have taken",
+    "explanation": "Gereksiz yere yapılmış geçmiş eylem: needn’t have + V3.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Modal Verbs: Deduction & Regret",
+    "level": "B2",
+    "question": "The lights are off. They _____ home already.",
+    "options": [
+      "must going",
+      "may go",
+      "can went",
+      "may have gone"
+    ],
+    "answer": "may have gone",
+    "explanation": "Olası geçmiş: may have + V3.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Modal Verbs: Deduction & Regret",
+    "level": "B2",
+    "question": "You _____ the contract without reading the small print.",
+    "options": [
+      "couldn’t signed",
+      "mustn’t have sign",
+      "shouldn’t sign",
+      "shouldn’t have signed"
+    ],
+    "answer": "shouldn’t have signed",
+    "explanation": "Geçmişte yanlış karar/eleştiri: shouldn’t have + V3.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Modal Verbs: Deduction & Regret",
+    "level": "B2",
+    "question": "The parcel _____ delivered by now; the tracking says it is still in transit.",
+    "options": [
+      "must have been",
+      "should be",
+      "might being",
+      "can’t have been"
+    ],
+    "answer": "can’t have been",
+    "explanation": "Passive perfect modal: can’t have been + V3.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Modal Verbs: Deduction & Regret",
+    "level": "B2",
+    "question": "He _____ the answer, but he chose to remain silent.",
+    "options": [
+      "must knowing",
+      "might knows",
+      "might have known",
+      "can know"
+    ],
+    "answer": "might have known",
+    "explanation": "Geçmişte olasılık: might have + V3.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Passive, Reporting & Causative",
+    "level": "B2",
+    "question": "The new policy is expected _____ next month.",
+    "options": [
+      "introducing",
+      "to introduce",
+      "to be introduced",
+      "being introduced"
+    ],
+    "answer": "to be introduced",
+    "explanation": "Passive infinitive: be expected to be + V3.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Passive, Reporting & Causative",
+    "level": "B2",
+    "question": "The suspect is believed _____ the country last night.",
+    "options": [
+      "that left",
+      "to leave",
+      "having left",
+      "to have left"
+    ],
+    "answer": "to have left",
+    "explanation": "Reporting passive + perfect infinitive, olay daha önce gerçekleşti.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Passive, Reporting & Causative",
+    "level": "B2",
+    "question": "I had my laptop _____ after it suddenly stopped working.",
+    "options": [
+      "repaired",
+      "to repair",
+      "repairing",
+      "repair"
+    ],
+    "answer": "repaired",
+    "explanation": "Have something done: işi başkasına yaptırmak.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Passive, Reporting & Causative",
+    "level": "B2",
+    "question": "The documents need _____ before the meeting.",
+    "options": [
+      "signing by",
+      "signed",
+      "to be signed",
+      "to sign"
+    ],
+    "answer": "to be signed",
+    "explanation": "Need + passive infinitive: to be + V3.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Passive, Reporting & Causative",
+    "level": "B2",
+    "question": "She got her phone _____ while travelling abroad.",
+    "options": [
+      "steal",
+      "to steal",
+      "stolen",
+      "stealing"
+    ],
+    "answer": "stolen",
+    "explanation": "Get + object + past participle: başına gelen olay.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Passive, Reporting & Causative",
+    "level": "B2",
+    "question": "It is essential that every applicant _____ the form in full.",
+    "options": [
+      "complete",
+      "completes",
+      "completed",
+      "will complete"
+    ],
+    "answer": "complete",
+    "explanation": "Mandative subjunctive: essential that + base verb.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Passive, Reporting & Causative",
+    "level": "B2",
+    "question": "The CEO is said _____ the offer twice.",
+    "options": [
+      "to have rejected",
+      "to reject",
+      "that rejected",
+      "rejecting"
+    ],
+    "answer": "to have rejected",
+    "explanation": "Is said to have + V3: geçmişte olduğu söylenen eylem.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Passive, Reporting & Causative",
+    "level": "B2",
+    "question": "The issue _____ at tomorrow’s board meeting.",
+    "options": [
+      "will have discussing",
+      "is discussing",
+      "will discuss",
+      "will be discussed"
+    ],
+    "answer": "will be discussed",
+    "explanation": "Gelecek zaman passive: will be + V3.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Passive, Reporting & Causative",
+    "level": "B2",
+    "question": "We _____ the heating system serviced every autumn.",
+    "options": [
+      "let",
+      "have",
+      "do",
+      "make"
+    ],
+    "answer": "have",
+    "explanation": "Have + object + V3: düzenli olarak hizmet/iş yaptırmak.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Passive, Reporting & Causative",
+    "level": "B2",
+    "question": "The results _____ until all the data has been checked.",
+    "options": [
+      "won’t be announced",
+      "haven’t announce",
+      "aren’t announcing",
+      "won’t announce"
+    ],
+    "answer": "won’t be announced",
+    "explanation": "Passive future: sonuçlar açıklanacak; özne işi yapan değil, etkilenen.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Gerunds, Infinitives & Verb Patterns",
+    "level": "B2",
+    "question": "The manager denied _____ the confidential file.",
+    "options": [
+      "to access",
+      "have accessed",
+      "having accessed",
+      "to have accessed"
+    ],
+    "answer": "having accessed",
+    "explanation": "Deny + gerund; daha önceki eylemi vurgulamak için having + V3.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Gerunds, Infinitives & Verb Patterns",
+    "level": "B2",
+    "question": "I regret _____ you that your application was unsuccessful.",
+    "options": [
+      "having inform",
+      "to informing",
+      "informing",
+      "to inform"
+    ],
+    "answer": "to inform",
+    "explanation": "Regret to do: üzücü bir şeyi şimdi bildirmek.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Gerunds, Infinitives & Verb Patterns",
+    "level": "B2",
+    "question": "I regret _____ him the truth; it caused unnecessary trouble.",
+    "options": [
+      "tell",
+      "to have tell",
+      "telling",
+      "to tell"
+    ],
+    "answer": "telling",
+    "explanation": "Regret + gerund: geçmişte yapılmış eylemden pişmanlık.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Gerunds, Infinitives & Verb Patterns",
+    "level": "B2",
+    "question": "She is used to _____ under pressure.",
+    "options": [
+      "work",
+      "working",
+      "worked",
+      "be work"
+    ],
+    "answer": "working",
+    "explanation": "Be used to + noun/gerund; burada to edattır.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Gerunds, Infinitives & Verb Patterns",
+    "level": "B2",
+    "question": "We used _____ near the coast when I was a child.",
+    "options": [
+      "live",
+      "living",
+      "to living",
+      "to live"
+    ],
+    "answer": "to live",
+    "explanation": "Used to + V1: geçmiş alışkanlık/durum.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Gerunds, Infinitives & Verb Patterns",
+    "level": "B2",
+    "question": "The article is worth _____.",
+    "options": [
+      "to be readed",
+      "to read",
+      "reading",
+      "read"
+    ],
+    "answer": "reading",
+    "explanation": "Worth + gerund; okunmaya değer.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Gerunds, Infinitives & Verb Patterns",
+    "level": "B2",
+    "question": "He admitted _____ the figures to make the results look better.",
+    "options": [
+      "having altered",
+      "to have alter",
+      "to alter",
+      "alter"
+    ],
+    "answer": "having altered",
+    "explanation": "Admit + gerund; önceki eylem için perfect gerund.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Gerunds, Infinitives & Verb Patterns",
+    "level": "B2",
+    "question": "I would rather you _____ the issue with her directly.",
+    "options": [
+      "will discuss",
+      "discuss",
+      "discussed",
+      "have discussed"
+    ],
+    "answer": "discussed",
+    "explanation": "Would rather + başka özne + Past Simple: şimdiki/gelecek tercih.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Gerunds, Infinitives & Verb Patterns",
+    "level": "B2",
+    "question": "The teacher made the students _____ the assignment again.",
+    "options": [
+      "to rewrite",
+      "rewrite",
+      "rewriting",
+      "rewrote"
+    ],
+    "answer": "rewrite",
+    "explanation": "Make + object + bare infinitive; passive olsaydı to gelirdi.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Gerunds, Infinitives & Verb Patterns",
+    "level": "B2",
+    "question": "He was made _____ the entire report.",
+    "options": [
+      "rewrote",
+      "to rewrite",
+      "rewrite",
+      "rewriting"
+    ],
+    "answer": "to rewrite",
+    "explanation": "Passive make: be made + to infinitive.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "_____ information you gave me was extremely useful.",
+    "options": [
+      "No article",
+      "The",
+      "An",
+      "A"
+    ],
+    "answer": "The",
+    "explanation": "Belirli ve daha önce bahsedilen information için the; information sayılamaz.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "There is _____ little chance of reaching an agreement today.",
+    "options": [
+      "a",
+      "very",
+      "the",
+      "so many"
+    ],
+    "answer": "very",
+    "explanation": "Very little = çok az; little burada sayılamayan isimle kullanılır.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "Neither of the proposals _____ acceptable to the committee.",
+    "options": [
+      "are",
+      "were being",
+      "is",
+      "have"
+    ],
+    "answer": "is",
+    "explanation": "Neither of + singular noun/pronoun genellikle tekil fiil alır.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "A number of employees _____ requested flexible hours.",
+    "options": [
+      "has",
+      "was",
+      "have",
+      "is"
+    ],
+    "answer": "have",
+    "explanation": "A number of + çoğul isim, çoğul fiil alır.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "The number of applicants _____ increased significantly.",
+    "options": [
+      "has",
+      "are",
+      "have",
+      "were"
+    ],
+    "answer": "has",
+    "explanation": "The number of + çoğul isim, tekil özne kabul edilir.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "The person to _____ I spoke was extremely helpful.",
+    "options": [
+      "whom",
+      "which",
+      "who",
+      "whose"
+    ],
+    "answer": "whom",
+    "explanation": "Edat sonrası resmi relative clause: whom (kişi).",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "The proposal, _____ was submitted yesterday, has been approved.",
+    "options": [
+      "that",
+      "who",
+      "which",
+      "whose"
+    ],
+    "answer": "which",
+    "explanation": "Virgüllü non-defining relative clause içinde that kullanılmaz.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "The reason _____ he resigned remains unclear.",
+    "options": [
+      "why",
+      "whose",
+      "which",
+      "where"
+    ],
+    "answer": "why",
+    "explanation": "Reason için why; alternatively the reason (that) ...",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "Despite _____ exhausted, she completed the presentation.",
+    "options": [
+      "being",
+      "be",
+      "to be",
+      "she was"
+    ],
+    "answer": "being",
+    "explanation": "Despite + noun/gerund; although + subject + verb.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "The project was postponed _____ a lack of funding.",
+    "options": [
+      "although",
+      "owing to",
+      "despite of",
+      "whereas"
+    ],
+    "answer": "owing to",
+    "explanation": "Owing to + noun phrase = nedeniyle.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "He is highly qualified; _____, he lacks practical experience.",
+    "options": [
+      "therefore",
+      "because",
+      "in addition",
+      "nevertheless"
+    ],
+    "answer": "nevertheless",
+    "explanation": "Nevertheless karşıtlık bildirir.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "The figures were inaccurate, _____ the conclusion was unreliable.",
+    "options": [
+      "which meant that",
+      "in spite",
+      "whereas",
+      "despite"
+    ],
+    "answer": "which meant that",
+    "explanation": "Which meant that önceki tüm duruma sonuç bağlar.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "She has little interest _____ politics.",
+    "options": [
+      "at",
+      "on",
+      "for",
+      "in"
+    ],
+    "answer": "in",
+    "explanation": "Interest in: doğru edat eşleşmesi.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "The company is committed _____ reducing its carbon footprint.",
+    "options": [
+      "to",
+      "for",
+      "with",
+      "at"
+    ],
+    "answer": "to",
+    "explanation": "Committed to + noun/gerund; to burada edattır.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "He insisted _____ paying for the meal.",
+    "options": [
+      "to",
+      "at",
+      "on",
+      "for"
+    ],
+    "answer": "on",
+    "explanation": "Insist on + gerund/noun.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "The new system is superior _____ the one we used before.",
+    "options": [
+      "from",
+      "than",
+      "to",
+      "over"
+    ],
+    "answer": "to",
+    "explanation": "Superior to: comparative adjective + to.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "She has a tendency _____ overthink every decision.",
+    "options": [
+      "for",
+      "to",
+      "at",
+      "of"
+    ],
+    "answer": "to",
+    "explanation": "Tendency to + infinitive.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "There were _____ people at the event than we had expected.",
+    "options": [
+      "fewer",
+      "fewest",
+      "less",
+      "little"
+    ],
+    "answer": "fewer",
+    "explanation": "Countable plural noun ile fewer kullanılır.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "We have _____ time than we thought, so let’s focus.",
+    "options": [
+      "few",
+      "many",
+      "fewer",
+      "less"
+    ],
+    "answer": "less",
+    "explanation": "Time sayılamaz isim; less kullanılır.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Articles, Clauses, Prepositions & Linking",
+    "level": "B2",
+    "question": "Each of the candidates _____ required to complete a written test.",
+    "options": [
+      "are",
+      "have",
+      "is",
+      "were"
+    ],
+    "answer": "is",
+    "explanation": "Each of + plural noun, tekil fiil alır.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "The evidence is too limited to _____ a definitive conclusion.",
+    "options": [
+      "do",
+      "make",
+      "take",
+      "draw"
+    ],
+    "answer": "draw",
+    "explanation": "Draw a conclusion = sonuç çıkarmak; doğal collocation.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "The committee reached a decision _____ lengthy discussions.",
+    "options": [
+      "despite of",
+      "whereas",
+      "during to",
+      "following"
+    ],
+    "answer": "following",
+    "explanation": "Following + noun = sonrasında; resmi bağlaç kullanımı.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "The figures need to be _____ into account before we proceed.",
+    "options": [
+      "putted",
+      "done",
+      "taken",
+      "made"
+    ],
+    "answer": "taken",
+    "explanation": "Take something into account = dikkate almak; passive form.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "The negotiations broke _____ after both sides refused to compromise.",
+    "options": [
+      "up",
+      "out",
+      "down",
+      "off"
+    ],
+    "answer": "down",
+    "explanation": "Break down: görüşme/süreç başarısız olup sona ermek.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "The report falls _____ of the standards we expected.",
+    "options": [
+      "low",
+      "less",
+      "behind",
+      "short"
+    ],
+    "answer": "short",
+    "explanation": "Fall short of: beklenen standardı karşılayamamak.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "Her explanation was plausible, but it did not quite _____ up.",
+    "options": [
+      "put",
+      "add",
+      "hold",
+      "make"
+    ],
+    "answer": "add",
+    "explanation": "Add up: mantıklı/ tutarlı olmak.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "The company is on the _____ of launching its new platform.",
+    "options": [
+      "verge",
+      "limit",
+      "border",
+      "edge"
+    ],
+    "answer": "verge",
+    "explanation": "On the verge of + gerund/noun: eşiğinde.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "The outcome largely depends _____ how the data is interpreted.",
+    "options": [
+      "on",
+      "of",
+      "from",
+      "with"
+    ],
+    "answer": "on",
+    "explanation": "Depend on: doğru edat.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "The manager objected _____ the proposal on financial grounds.",
+    "options": [
+      "against",
+      "with",
+      "to",
+      "for"
+    ],
+    "answer": "to",
+    "explanation": "Object to + noun/gerund.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "The issue is not so much cost _____ long-term reliability.",
+    "options": [
+      "as",
+      "but",
+      "that",
+      "than"
+    ],
+    "answer": "as",
+    "explanation": "Not so much X as Y: asıl vurgulanan karşılaştırma.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "The more carefully you plan, _____ likely you are to encounter problems.",
+    "options": [
+      "the less",
+      "the fewer",
+      "less",
+      "fewer"
+    ],
+    "answer": "the less",
+    "explanation": "The + comparative, the + comparative yapısı.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "Scarcely had we arrived _____ the storm began.",
+    "options": [
+      "while",
+      "then",
+      "than",
+      "when"
+    ],
+    "answer": "when",
+    "explanation": "Scarcely + inversion + when.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "The proposal was rejected, not because it was impractical, _____ because it was too expensive.",
+    "options": [
+      "and",
+      "but",
+      "although",
+      "so"
+    ],
+    "answer": "but",
+    "explanation": "Not because X, but because Y paralel karşıt yapı.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "He speaks as though he _____ everything about the subject.",
+    "options": [
+      "knew",
+      "would know",
+      "has known",
+      "knows"
+    ],
+    "answer": "knew",
+    "explanation": "As though + Past Simple: gerçek dışı/mesafeli varsayım.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "I’d sooner you _____ this matter with anyone else.",
+    "options": [
+      "didn’t discuss",
+      "don’t discuss",
+      "haven’t discussed",
+      "won’t discuss"
+    ],
+    "answer": "didn’t discuss",
+    "explanation": "Would sooner + başka özne + Past Simple.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "The sooner we receive the documents, _____ we can finalise the deal.",
+    "options": [
+      "the sooner",
+      "soonest",
+      "sooner",
+      "the soonest"
+    ],
+    "answer": "the sooner",
+    "explanation": "The comparative, the comparative.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "Far _____ I am concerned, the decision is final.",
+    "options": [
+      "as",
+      "that",
+      "than",
+      "like"
+    ],
+    "answer": "as",
+    "explanation": "As far as I am concerned: görüş bildirme kalıbı.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "There is no point _____ about something we cannot change.",
+    "options": [
+      "worried",
+      "worry",
+      "worrying",
+      "to worry"
+    ],
+    "answer": "worrying",
+    "explanation": "There is no point + gerund.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "She would have succeeded _____ the lack of support.",
+    "options": [
+      "but for",
+      "although",
+      "despite of",
+      "unless"
+    ],
+    "answer": "but for",
+    "explanation": "But for + noun phrase = ... olmasaydı.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Usage, Collocations & Nuance",
+    "level": "B2",
+    "question": "The findings are consistent _____ previous research.",
+    "options": [
+      "to",
+      "by",
+      "for",
+      "with"
+    ],
+    "answer": "with",
+    "explanation": "Consistent with: uyumlu/tutarlı.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "It was _____ difficult a task that nobody volunteered.",
+    "options": [
+      "so",
+      "too",
+      "very",
+      "such a"
+    ],
+    "answer": "so",
+    "explanation": "So + adjective + a/an + noun yapısı kullanılır: so difficult a task. Such kullanılsaydı such a difficult task olurdu.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "So convincing _____ that even the critics applauded.",
+    "options": [
+      "her argument was",
+      "was her argument",
+      "her argument did",
+      "did her argument"
+    ],
+    "answer": "was her argument",
+    "explanation": "So + adjective başta olduğunda inversion: was + subject.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "He would rather _____ at home than attend the formal dinner.",
+    "options": [
+      "stayed",
+      "stay",
+      "staying",
+      "to stay"
+    ],
+    "answer": "stay",
+    "explanation": "Would rather + bare infinitive.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "I’d rather you _____ me before making a final decision.",
+    "options": [
+      "consult",
+      "have consulted",
+      "consulted",
+      "will consult"
+    ],
+    "answer": "consulted",
+    "explanation": "Would rather + subject + Past Simple.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "The book is believed _____ into more than twenty languages.",
+    "options": [
+      "being translated",
+      "to have been translated",
+      "to be translating",
+      "to translate"
+    ],
+    "answer": "to have been translated",
+    "explanation": "Perfect passive infinitive: to have been + V3.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "No matter how hard _____, he could not solve the puzzle.",
+    "options": [
+      "did he try",
+      "he had tried",
+      "he tried",
+      "tried he"
+    ],
+    "answer": "he tried",
+    "explanation": "No matter how + clause; normal word order.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "Whatever _____, do not share your password.",
+    "options": [
+      "would happen",
+      "happens",
+      "will happen",
+      "happened"
+    ],
+    "answer": "happens",
+    "explanation": "Genel/gelecek koşul anlamında whatever + Present Simple.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "The more I read about it, _____ confused I become.",
+    "options": [
+      "the more",
+      "more",
+      "the much",
+      "the most"
+    ],
+    "answer": "the more",
+    "explanation": "The more..., the more... korelatif karşılaştırma.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "She denied _____ the instructions, despite the evidence.",
+    "options": [
+      "ignore",
+      "to have ignore",
+      "to ignore",
+      "having ignored"
+    ],
+    "answer": "having ignored",
+    "explanation": "Deny + gerund; perfect gerund geçmişteki eylemi vurgular.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "I am not accustomed to _____ such long hours.",
+    "options": [
+      "working",
+      "worked",
+      "be work",
+      "work"
+    ],
+    "answer": "working",
+    "explanation": "Be accustomed to + gerund/noun.",
+    "answerIndex": 0
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "The company had no choice but _____ the branch.",
+    "options": [
+      "closing",
+      "close",
+      "to close",
+      "closed"
+    ],
+    "answer": "to close",
+    "explanation": "Have no choice but to + infinitive.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "He is unlikely _____ the offer without negotiating first.",
+    "options": [
+      "accept",
+      "to accepting",
+      "accepting",
+      "to accept"
+    ],
+    "answer": "to accept",
+    "explanation": "Be likely/unlikely + to infinitive.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "It is high time we _____ a decision.",
+    "options": [
+      "have made",
+      "make",
+      "will make",
+      "made"
+    ],
+    "answer": "made",
+    "explanation": "It is high time + Past Simple, şimdiki/gelecek gereklilik.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "I would just as soon you _____ the matter for now.",
+    "options": [
+      "will leave",
+      "have left",
+      "left",
+      "leave"
+    ],
+    "answer": "left",
+    "explanation": "Would just as soon + subject + Past Simple.",
+    "answerIndex": 2
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "The plan, _____ ambitious, is achievable with sufficient funding.",
+    "options": [
+      "however",
+      "nevertheless",
+      "despite",
+      "although"
+    ],
+    "answer": "although",
+    "explanation": "Although + adjective tek başına değil; burada although ambitious = although it is ambitious (reduced clause).",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "_____ the weather, the event will take place outdoors.",
+    "options": [
+      "Despite of",
+      "Although",
+      "Nevertheless",
+      "Regardless of"
+    ],
+    "answer": "Regardless of",
+    "explanation": "Regardless of + noun phrase.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "The witness gave an account _____ differed considerably from the official version.",
+    "options": [
+      "whose",
+      "that",
+      "what",
+      "where"
+    ],
+    "answer": "that",
+    "explanation": "Defining relative clause: account that ...; which de kullanılabilir ama seçeneklerde yok.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "The person _____ car was damaged has contacted the police.",
+    "options": [
+      "whom",
+      "whose",
+      "who",
+      "which"
+    ],
+    "answer": "whose",
+    "explanation": "Possessive relative pronoun: whose.",
+    "answerIndex": 1
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "Only when the results were published _____ the scale of the problem.",
+    "options": [
+      "we understood",
+      "have we understand",
+      "we did understood",
+      "did we understand"
+    ],
+    "answer": "did we understand",
+    "explanation": "Only when başta: inversion.",
+    "answerIndex": 3
+  },
+  {
+    "topic": "Advanced Sentence Structures",
+    "level": "B2",
+    "question": "Notwithstanding _____ objections, the plan went ahead.",
+    "options": [
+      "them",
+      "their",
+      "they",
+      "theirs"
+    ],
+    "answer": "their",
+    "explanation": "Notwithstanding + noun phrase.",
+    "answerIndex": 1
   }
 ]
