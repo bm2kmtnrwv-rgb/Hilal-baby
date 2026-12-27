@@ -63,3 +63,10 @@ B1 paketindeki örnekler kelime türüne göre yeniden düzenlendi; fiil, isim, 
 - Adds selectable practice modes: vocabulary, grammar & tenses, and mixed exam.
 - Includes A2/B1/B2 grammar questions with Turkish explanations for the correct answer.
 - Adds a standalone `grammar-questions.json` question bank.
+
+
+## Wordly 3.5 – Expanded Practice & Answer Validation
+- Expanded the grammar/time question bank with a broader A2/B1/B2 mix.
+- Correct answers are stored and checked as exact option text (not numeric option indexes).
+- Answer comparison trims accidental surrounding whitespace.
+- Grammar, tense, vocabulary and mixed practice modes remain available.
